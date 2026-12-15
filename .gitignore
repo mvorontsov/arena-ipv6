@@ -1,0 +1,8 @@
+# Тяжёлые артефакты стенда — не в Git
+lab/images/
+lab/tools/
+lab/*.png
+
+# Python
+__pycache__/
+*.pyc
